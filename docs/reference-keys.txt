@@ -18,6 +18,7 @@ guiness-beef-stew
 ingredients
 prep
 recipe
+online-recipes-to-check
 yankee-pot-roast
 lohiketo
 chicken-vegetable-soup
@@ -33,3 +34,4 @@ sharing-your-book
 publishing
 pages
 metadata-for-sharing
+subtitle

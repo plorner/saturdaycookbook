@@ -14,7 +14,7 @@ For an amazing Mom who always put dinner on the table
 
 # Intro to Low Kitchen-Impact Cooking
 
-So what does "low impact" mean when it comes to the kitchen? Basically, it means that you're getting the most bang for your buck - ie the time spent in the kitchen. Prep is minimal, the number of pots and pans is minimal, and you're never getting just one meal for all the time you spent at the stove. Let's get introduced to the key tenets of low impact cooking.
+So what does "low impact" mean when it comes to the kitchen? Basically, it means that you're getting the most bang for your buck - ie the time spent in the kitchen. Prep is minimal, the number of pots and pans is minimal, and you're never getting just one meal for all the time you spent at the stove. Let's get introduced to the "Ten Commandments" of low impact cooking.
 
 1. *Time spent prepping is kept to a minimum*
 
@@ -22,7 +22,7 @@ Low impact cooking doesn't involve extensive prep time. Is strew meat on sale at
 
 2. *Cooking implements are few and far between*
 
-While we're at it, the implements you need for prepping food should be minimal as well. Don't pull out the food processor. Don't get a mandolin. Don't do anything that involves reaching for more than the following two tools:
+While we're at it, the implements you need for prepping food should be minimal as well. Don't pull out the food processor. Don't get a mandolin.^[Many thumbs were sliced to bring us this information.] Don't do anything that involves reaching for more than the following two tools:
 
 - a knife for dicing
 - a vegetable peeler
@@ -33,25 +33,96 @@ That's it. Occasionally I'll ask you to grab the pasta strainer or a masher for 
 
 Low impact cooking means that you're never getting extra pots and pans dirty. Only one pot or pan that's actively being used. At most, there's a second pot being used to heat up pasta. That's it. 
 
+4. *Limited ingredients that are accessible and don't spoil*
 
+I'll be honest, the ingredients here are going to involve a few usual suspects. There are a few workhorse ingredients that will end up in most of the dishes here, meaning there are very few cases where you're far off from one of the recipes here. Carrots, celery, and yellow onion are the base of countless tasty soups, stews, and braises, and they won't wilt in the fridge if you look at them wrong.
+
+5. *No need to scale up, these recipes WILL give you a few meals*
+
+One of the keys of low impact cooking is getting the most out of every time you fire up the oven. For most of these recipes, you'll naturally have enough for a few servings' worth of leftovers. That means you get delicious, homecooked meals two or three more times, and all it takes is a few minutes in the microwave.
+
+6. *Hands off cooking that doesn't chain you to the stove*
+
+Another important point: none of these meals should have you feeling like you're tethered to the kitchen. Dutch oven recipes that can go into the oven or slowly simmer on the stove are a great way to avoid feeling like you can't really get out of "cooking mode" until it's finally done.
+
+7. *Decide when you've got time to get the A, and when the B+ is okay*
+
+For all of these recipes, you'll note a few extra steps you can take to take your B+ meal to an A. Do you *need* to do it? No. Would it be nice if you've got some extra time (or you're cooking to impress)? Sure. Extra steps are included with recipes if you have the time or energy, but none of these recipes will let you down if you do the simple version. And to be clear, I'm not including *any* extra steps unless they really do make a noticeable difference.
+
+8. *Simple grains and starches that supplement cooking and round out a full meal*
+
+Almost all of these recipes are going to involve building flavor in the pot or pan with a protein and healthy servings of vegetables. To reduce the amount of work going into side dishes, both in terms of prep and time management, we're going to rely on pasta, rice, and potatoes to round out our meals - and soak up all the flavor you're building in the pot! That's also what makes reheating leftovers so easy: reheating beef stew with a healthy serving of brown rice isn't just easy, it's a full meal!
+
+9. *Reduced use of prep plates and utensils to keep cleanup easy*
+
+Remember the first time you saw Julia Child's *bœuf bourguignon* involved blanching bacon, wiping out pots only to get them dirty again, and sprinkling onion shavings onto the floor just to enrage your wife?^[Last bit might be specific to me.] Low impact cooking is not going to make you a world renowned chef. That is okay. We're going to make a few decisions that won't win us a Michelin star, but they will make life a lot easier!
+
+10. *An accessible cookbook that respects your time (that's me!)*
+
+It's never been easy to find a plethora of online recipes from brilliant chefs, hip YouTube influencers, and loving home cooks. Unfortunately, a lot of these websites are cluttered with ads, and many of them purposely drag things out to increase ad revenue, almost like they're hiding the good stuff from you! This cookbook is an ebook that you can quickly navigate using hyperlinks. Click the footnote at the end of this sentence to see what I mean.^[See what I mean? The arrows at the end will send you right back to where you were.] It has a searchbar you can use to look through the whole cookbook. AND it's totally ad free! Call that payback for carrying me for 9 months - solid work by the way.
 
 # (PART\*) Dutch Oven recipes for the oven {-}
 
 # Guiness Beef Stew
 
-simple stew recipe
+This is a classic, and no one who tastes it will ever believe how easy it is. Do you *need* to use Guiness (or another stout) for the broth? No, but it adds a whole bunch flavor that takes this beef stew above and beyond. One can or bottle is enough, and you can top up with a little bit of chicken stock if you think the liquid is a little short.
 
 ## ingredients 
 
-ingredients go here
+**Meat**
 
-## prep
+- 2.5 lbs chuck roast OR stew meat^[Tyler's dad works as a meat cutter and uses this for great beef stews. Online foodies will insist these off cuts are awful and you should ALWAYS buy chuck. I think this opinion was more popular before beef prices really took off!]
+- *a few slices of chopped up bacon will add some flavor, but not strictly necessary*
 
-prep steps go here
+**Vegetables**
 
-## recipe
+- 2 yellow onions
+- 4 ribs of celery
+- 5-6 whole carrots
+- 3-4 cloves garlic
 
-recipe goes here
+**Spice rack**
+
+- 1 bay leaf
+- 1 tbsp garlic powder
+- 1 tbsp onion powder
+- 1/2 tbsp black pepper
+- Worcestershire Sauce
+- 2 tbsp tomato paste (extra)
+- 1/2 tbsp paprika / smoked paprika (extra)
+
+**Other ingredients**
+
+- 1 can/bottle of Guinness stout
+- 2 cups chicken stock (to supplement beer for stewing liquid)^[Most recipes tell you to have the stock warmed in a pot so you can pour / whisk it into the vegetables and beef. Microwaving water and dropping some Better than Boullion in there works just as well.]
+- 1 tbsp flour
+- canola/vegetable oil
+
+## Prep
+
+If you're using chuck roast, start by dicing it into 2-inch cubes. They'll cook for a while, so leaving them larger is okay. Sprinkle a generous amount of kosher salt onto the cubed beef. 
+
+*Giving the beef lots of time to absorb the salt for a dry brine is a nice extra step.* A few hours is great, but any amount of time helps. If you're using stew meat, this step is easier because you don't need to get the cutting board out and can just mix the beef and salt in a bowl straight out of the package.
+
+Rough chop the vegetables - they're going to be stewing for quite a while, so there's no need to finely dice them. It's better to used fresh garlic, but I won't judge if you use garlic from the jar!^[I will actually, but such is life.] If you're using a prep bowl to keep all the vegetables together, put the bay leaf in there with them. They can take more punishment than the rest of your spice rack items.
+
+This'll go more quickly if you have the beer at room temperature.
+
+## Recipe
+
+Start by setting the oven to 275 so that it's ready for the stew when we're done prepping it on the stove. Bring your dutch oven to medium-high heat - we want it nice and hot to get a good sear on the beef. Sear the cubed beef in batches, as overcrowding the pot will prevent you from getting the really good sear that builds up flavor in the pot. Searing the beef cubes in batches might seem like a prime candidate for "nice extra step." It's not. Searing the beef adds so much extra flavor to the stew that I can't in good conscience relegate to the extra steps category. That's also why we're using canola/vegetable oil. We want an oil that can withstand the high heat we're using to sear the beef. Oils with a low smoke point will smoke you out of the kitchen if you do this step right, or even ignite!
+
+*This part is extra though: if there are a few big wads of fat in your chuck roast, cut them off and render the fat in the dutch oven as you bring it to heat.* This will let you sear the beef in the rendered fat and give you "more beef per beef."
+
+Once you've finished searing the beef, saute the vegetables in the pot, reducing the heat (and adding extra oil if necessary). Once the vegetables have softened and the heat in the pot is reduced, add your spices and seasonings. We just want to toast them a little bit to release the flavor. Before too long, add in the flour as well. This will help cook off some of the flour taste, as well as thicken the base of our stew as we simmer down all the beer and stock. Don't go too long, as we don't want the flour to burn.
+
+After incorporating the flour (so that you don't see any flour chunks in the vegetables and it seems dispersed throughout the pot), pour in your beer. It's going to foam up, and we want to cook it until most of the alcohol has cooked off (you don't get that bitter hint of alcohol vapors when you lean over the pot).^[Alcohol doesn't cook off as thoroughly as we're led to believe, and on its own it actually has a fairly bitter taste. Cooking off the alcohol will greatly improve the flavor of the stew.]
+
+At this point, it's time to add the beef back into the pot - don't forget all the beef juices that may have seeped out onto the plate! Now's the time to top up with chicken stock until the beef is ALMOST covered by the liquid. Give the pot one last good stir, and transfer to the oven (which will have come to temperature while we prepared the stew on the stove). You CAN finish the stew on the stove, but putting it in the oven will 1) cook the stew more evenly (helping us avoid burnt bits on the bottom) and 2) make it easier to wander away from the kitchen without worrying about micromanaging the burner strength.
+
+## Online recipes to check
+
+Once again, refer to Nagi's excellent work: [Irish Guinness Beef Stew](https://www.recipetineats.com/irish-beef-and-guinness-stew/)
 
 # Yankee Pot Roast
 
