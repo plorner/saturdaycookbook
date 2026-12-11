@@ -1,5 +1,5 @@
 --- 
-title: "It's Saturday! A Son's Guide to Simple, Low Kitchen-Impact Cooking"
+title: "It's Saturday! A Son's Guide to Simple, Low-Kitchen-Impact Cooking"
 # subtitle: ""
 author: "Dr. Paul S Orner"
 date: "2026-12-11"
@@ -14,9 +14,25 @@ description: |
   set in the _output.yml file.
 biblio-style: apalike
 csl: chicago-fullnote-bibliography.csl
+cover-image: "images/soninthekitchen.jpeg"
 ---
 
-# About
+# It’s Saturday! A Son’s Guide to Simple, Low-Kitchen-Impact Cooking {-}
+
+<img src="images/adultsoninthekitchenrecolor_fatter.jpeg" alt="" width="80%" style="display: block; margin: auto;" />
+
+A collection of simple recipes that taste great, come together easily, and don't make a mess!
+
+This collection of recipes comes from a son's realization that 1) he loved cooking for the people he loves and 2) the people he loves aren't so in love with the state of the kitchen when he's done. His wife has affectionately dubbed his kitchen persona "Hurricane Paul," and things came to a head when Mom boldly declared: "You're not cooking tomorrow!" But what was tomorrow? "It's SATURDAY!" And that was that.
+
+This is a collection of recipes that are easy to follow and packed with flavor, but just as importantly won't wreak havoc on a dear mother's kitchen. There are no obscure ingredients, and no special kitchen appliances will pop up in these instructions. Most of them involve just one pot. Optional steps that "zhuzh up" a recipe are included, but when life is busy (or you're just having one of those days) the base recipes will never fail to satisfy. 
+
+This is a small way of paying back a loving wife and mother who worked for years, yet never failed to put dinner on the table for her family each night. It reflects a sustained effort to try out multiple approaches to classic recipes, figuring out when shortcuts don't hurt too much, and which steps of a recipe simply can't be omitted.  
+
+And to my loving wife: I'm sorry about that time crab ended up on the ceiling. It won't happen again. Probably...
+
+With love,\n
+Hurricane Paul
 
 This is a _sample_ book written in **Markdown**. You can use anything that Pandoc's Markdown supports; for example, a math equation $a^2 + b^2 = c^2$.
 
