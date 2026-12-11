@@ -15,6 +15,9 @@ parts
 dedication
 intro-to-low-kitchen-impact-cooking
 guiness-beef-stew
+ingredients
+prep
+recipe
 yankee-pot-roast
 lohiketo
 chicken-vegetable-soup

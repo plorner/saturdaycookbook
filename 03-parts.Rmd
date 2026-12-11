@@ -41,6 +41,18 @@ Low impact cooking means that you're never getting extra pots and pans dirty. On
 
 simple stew recipe
 
+## ingredients 
+
+ingredients go here
+
+## prep
+
+prep steps go here
+
+## recipe
+
+recipe goes here
+
 # Yankee Pot Roast
 
 pot roast recipe
