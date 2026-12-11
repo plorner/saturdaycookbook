@@ -1,20 +1,3 @@
---- 
-title: "It's Saturday! A Son's Guide to Simple, Low Kitchen-Impact Cooking"
-# subtitle: ""
-author: "Dr. Paul S Orner"
-date: "2026-12-10"
-site: bookdown::bookdown_site
-documentclass: book
-bibliography: [book.bib, packages.bib]
-# url: your book url like https://pkg.yihui.org/bookdown
-# cover-image: path to the social sharing image like images/cover.jpg
-description: |
-  This is a minimal example of using the bookdown package to write a book.
-  The HTML output format for this example is bookdown::bs4_book,
-  set in the _output.yml file.
-biblio-style: apalike
-csl: chicago-fullnote-bibliography.csl
----
 
 # subtitle: ""
 
