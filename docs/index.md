@@ -2,7 +2,7 @@
 title: "It's Saturday! A Son's Guide to Simple, Low Kitchen-Impact Cooking"
 # subtitle: ""
 author: "Dr. Paul S Orner"
-date: "2026-12-10"
+date: "2026-12-11"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: [book.bib, packages.bib]
