@@ -116,7 +116,7 @@ Start by setting the oven to 275 so that it's ready for the stew when we're done
 
 Once you've finished searing the beef, saute the vegetables in the pot, reducing the heat (and adding extra oil if necessary). Once the vegetables have softened and the heat in the pot is reduced, add your spices and seasonings. We just want to toast them a little bit to release the flavor. Before too long, add in the flour as well. This will help cook off some of the flour taste, as well as thicken the base of our stew as we simmer down all the beer and stock. Don't go too long, as we don't want the flour to burn.
 
-After incorporating the flour (so that you don't see any flour chunks in the vegetables and it seems dispersed throughout the pot), pour in your beer. It's going to foam up, and we want to cook it until most of the alcohol has cooked off (you don't get that bitter hint of alcohol vapors when you lean over the pot).^[Alcohol doesn't cook off as thoroughly as we're led to believe, and on its own it actually has a fairly bitter taste. Cooking off the alcohol will greatly improve the flavor of the stew.]
+After incorporating the flour (so that you don't see any flour chunks in the vegetables and it seems dispersed throughout the pot), pour in your beer. It's going to foam up, and we want to cook it until most of the alcohol has cooked off (you don't get that bitter hint of alcohol vapors when you lean over the pot).^[Alcohol doesn't cook off as thoroughly as we're led to believe, and on its own it actually has a fairly bitter taste. Cooking off the alcohol will greatly improve the flavor of the stew.] Cooking the alcohol off is easier at this point, which is why we're adding the beer first, THEN the stock in the next step.
 
 At this point, it's time to add the beef back into the pot - don't forget all the beef juices that may have seeped out onto the plate! Now's the time to top up with chicken stock until the beef is ALMOST covered by the liquid. Give the pot one last good stir, and transfer to the oven (which will have come to temperature while we prepared the stew on the stove). You CAN finish the stew on the stove, but putting it in the oven will 1) cook the stew more evenly (helping us avoid burnt bits on the bottom) and 2) make it easier to wander away from the kitchen without worrying about micromanaging the burner strength. Start with the dutch oven lid slightly askew to let some of the liquid evaporate. At 275, we're probably looking at 3-4 hours before the beef is fork tender. Cover the pot entirely if you think it's evaporating too quickly, or leave it uncovered entirely at the end to help it thicken up.
 
@@ -127,6 +127,12 @@ When you're about 2 hours in, add your dutch golden potatoes - they're waxy pota
 Once again, refer to Nagi's excellent work: [Irish Guinness Beef Stew](https://www.recipetineats.com/irish-beef-and-guinness-stew/)
 
 Adam Ragusea is another "usual suspect" in our lineup of practical YouTube chefs with simple, flavor-packed recipes: [Easy Big Beef Stew](https://www.youtube.com/watch?v=p53xab3c3tg)
+
+# Yankee Pot Roast
+
+pot roast recipe
+
+# (PART\*) Dutch Oven recipes for the stove {-}
 
 # Classic Chicken Noodle Soup
 
@@ -166,7 +172,7 @@ Begin by putting the whole chicken in the pot (dutch oven works great for this) 
 
 As it first comes to a simmer, lots of the "scum" will float to the top in a foam. A neat trick I saw on Youtube is to have the pot off center on the burner once it comes to a simmer. The stock will bubble more vigorously on the side that's hotter, and it'll push the scum to one corner of the pot. Neat, right?
 
-After you've skimmed the scum, adjust the burner to keep it at a light simmer when covered, then let the chicken poach for 1.5-2 hours. *You'll know it's done when tugging at the leg separates it cleanly from the bird.* Pull the whole chicken out of the pot, and use a skimmer to remove the random vegetable chunks and chicken bits left floating around in the broth. America's Test Kitchen has a version of this recipe where you leave the thighs in the pot longer to cook the dark meat more thoroughly, but I don't find this strictly necessary. Give it a shot if you want though - the dark meat can take the extra punishment!
+After you've skimmed the scum, adjust the burner to keep it at a light simmer when covered, then let the chicken poach for 1.5-2 hours. *You'll know it's done when tugging at the leg separates it cleanly from the bird.* Pull the whole chicken out of the pot, and use a skimmer to remove the random vegetable chunks and chicken bits left floating around in the broth. Bon Appétit has a version of this recipe where you leave the thighs in the pot longer to cook the dark meat more thoroughly, but I don't find this strictly necessary. Give it a shot if you want though - it'll help if you're worried about overcooking the breast meat, and the dark meat can take the extra punishment!
 
 While the chicken is poaching, you'll have plenty of time to dice up a hearty amount of vegetables - this time in bite-sized pieces you'd like in a soup. It might seem like a lot of vegetables, but this recipe makes A LOT of chicken noodle soup, plus the vegetables will get smaller as they cook and release some of their moisture into the broth - adding more flavor to the broth as well! Let the vegetables cook for about an hour or so at a simmer. Towards the end of that hour, add the egg noodles or ditalini to the soup - both of these cook pretty quickly, and they'll soak up all the flavor from the broth!^[When planning for leftovers, keep in mind that the pasta will continue to absorb broth, resulting in those huge, tender egg noodles you're used to having in the Campbell's soup version.] 
 
@@ -174,11 +180,13 @@ Conveniently, this gives the chicken time to cool so that you can pull the meat 
 
 Once the vegetables and pasta are done cooking, season the soup to taste with salt and pepper. If you're using dill and/or parsley, now's the time to finely mince it and throw it into the soup. Add the chicken back at the end - it's already fully cooked, and cooking the small white meat pieces any more can risk drying them out. Taste one last time to see if you need a bit more salt (with how much broth and how many vegetables went into the soup, you might be surprised at how much salt you can add without going overboard), and enjoy a delicous bowl of homemade chicken noodle soup!
 
-# Yankee Pot Roast
+## Online recipes to check
 
-pot roast recipe
+This recipe is something I've arrived at after testing two simple (but very flavorful) chicken soup recipes. 
 
-# (PART\*) Dutch Oven recipes for the stove {-}
+Adam Ragusea's [Chicken Soup 101](https://www.youtube.com/watch?v=xudhMRXvJI0) is the main inspiration here, and it's a video I went back to countless times - great for a visual guide to follow along if you're unsure.
+
+I really like the Bon Appétit [Chicken Noodle Soup](https://www.youtube.com/watch?v=qRcCSNdGdKM). I've listed their use of dill as "extra" above, but I think it really takes the soup to the next level, so make a point to throw it in there. This recipe is a LITTLE more involved than what I've laid out here, but worth a watch if you're curious (and probably a more technically correct way of cooking the dark meat longer and avoiding overcooking the lean breast meat). *Alternatively, their use of one pot to poach the chicken and a second pot to cook the soup in after straining the broth might help if you find there's too much gunk in the poaching pot to easily strain with just a skimmer.*
 
 # Lohiketo
 
