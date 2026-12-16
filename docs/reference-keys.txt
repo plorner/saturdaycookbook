@@ -18,6 +18,9 @@ ingredients
 prep
 recipe
 online-recipes-to-check
+classic-chicken-noodle-soup
+ingredients-1
+recipe-1
 yankee-pot-roast
 lohiketo
 chicken-vegetable-soup
@@ -33,3 +36,6 @@ sharing-your-book
 publishing
 pages
 metadata-for-sharing
+hen-sausage-gumbo
+making-the-roux---life-in-the-fast-lane
+poaching-the-chicken

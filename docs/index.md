@@ -2,7 +2,7 @@
 title: "It's Saturday! A Son's Guide to Simple, Low-Kitchen-Impact Cooking"
 # subtitle: ""
 author: "Dr. Paul S Orner"
-date: "2026-12-11"
+date: "2026-12-15"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: [book.bib, packages.bib]
@@ -29,7 +29,7 @@ This is a collection of recipes that are easy to follow and packed with flavor, 
 
 This is a small way of paying back a loving wife and mother who worked for years, yet never failed to put dinner on the table for her family each night. It reflects a sustained effort to try out multiple approaches to classic recipes, figuring out when shortcuts don't hurt too much, and which steps of a recipe simply can't be omitted.  
 
-And to my loving wife: I'm sorry about that time crab ended up on the ceiling. It won't happen again. Probably...
+And to my loving wife: I'm sorry again about that time crab ended up on the ceiling. It won't happen again. Probably...
 
 With love,\n
 Hurricane Paul
