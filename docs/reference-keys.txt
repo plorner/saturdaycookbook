@@ -23,7 +23,11 @@ classic-chicken-noodle-soup
 ingredients-1
 recipe-1
 online-recipes-to-check-1
-lohiketo
+lohikeitto
+ingredients-2
+prep-1
+recipe-2
+online-recipes-to-check-2
 chicken-vegetable-soup
 crispy-chicken-thighs
 footnotes-and-citations
