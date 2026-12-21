@@ -28,8 +28,11 @@ ingredients-2
 prep-1
 recipe-2
 online-recipes-to-check-2
-chicken-vegetable-soup
-crispy-chicken-thighs
+crispy-chicken-thighs-rice
+ingredients-3
+prep-2
+recipe-3
+recipes-to-check-online
 footnotes-and-citations
 footnotes
 citations
