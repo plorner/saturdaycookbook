@@ -4,6 +4,10 @@
 
 This is a classic, and no one who tastes it will ever believe how easy it is. Do you *need* to use Guiness (or another stout) for the broth? No, but it adds a whole bunch flavor that takes this beef stew above and beyond. One can or bottle is enough, and you can top up with a little bit of chicken stock if you think the liquid is a little short.
 
+```{r echo=FALSE, out.width="60%", fig.align="center"}
+knitr::include_graphics("images/beefstew_wide.jpg")
+```
+
 ## ingredients 
 
 **Meat**
@@ -48,6 +52,11 @@ This'll go more quickly if you have the beer at room temperature.
 ## Recipe
 
 Start by setting the oven to 275 so that it's ready for the stew when we're done prepping it on the stove. Bring your dutch oven to medium-high heat - we want it nice and hot to get a good sear on the beef. Sear the cubed beef in batches, as overcrowding the pot will prevent you from getting the really good sear that builds up flavor in the pot. Searing the beef cubes in batches might seem like a prime candidate for "nice extra step." It's not. Searing the beef adds so much extra flavor to the stew that I can't in good conscience relegate to the extra steps category. That's also why we're using canola/vegetable oil. We want an oil that can withstand the high heat we're using to sear the beef. Oils with a low smoke point will smoke you out of the kitchen if you do this step right, or even ignite!
+
+```{r echo=FALSE, out.width="40%"}
+knitr::include_graphics(c("images/preppingtosearbeefcubes.jpg",
+                        "images/searedbeef.jpg"))
+```
 
 *This part is extra though: if there are a few big wads of fat in your chuck roast, cut them off and render the fat in the dutch oven as you bring it to heat.* This will let you sear the beef in the rendered fat and give you "more beef per beef."
 

@@ -21,3 +21,9 @@ Dry brining is a simple step that adds a lot of flavor to the final dish. This w
 For more info on the science behind this check out this Serious Eats [article on dry brining](https://www.seriouseats.com/how-to-dry-brine), as well as Southern Living's [comparison of wet brines and dry brines](https://www.southernliving.com/wet-brine-vs-dry-brine-12240169). Admittedly you don't need to know the science behind it, but it helps drive home the point of why it adds so much flavor to the meal.
 
 Doing a dry brine is also easy because it doesn't involve creating a salt bath like a wet brine involves. It doesn't involve much time at all actually, just a few minutes to pull the cut of meat out of the fridge, season it generously with kosher salt, and leaving it (uncovered) in the fridge for a few hours for chicken thighs and steaks, or close to 24 hours for large roasts. 
+
+# Sharing this cookbook {-}
+
+Use the link https://plorner.github.io/saturdaycookbook/index.html or the below QR code to access the online (most up-to-date) version of the cookbook:
+
+<img src="images/isc_qrcode.png" alt="" width="40%" style="display: block; margin: auto;" />

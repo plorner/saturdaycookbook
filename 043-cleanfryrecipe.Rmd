@@ -4,6 +4,10 @@ Frying fish and shrimp is one of the best ways to ensure that they remain juicy 
 
 **This recipe for fried shrimp is great because it involves getting just two things dirty - a mixing bowl to prep the fish or shrimp, and a Ziploc bag you can throw out right after you're done.** No big tray of flour that goes unused (and CAN'T be resued), no wasting four eggs just to do egg washes, and no mountain of bread crumbs that (again) can't even be repurposed because it's already touched raw meat.
 
+```{r echo=FALSE, out.width="60%", fig.align="center"}
+knitr::include_graphics("images/friedshrimpfinished.jpg")
+```
+
 ## Ingredients
 
 **Protein**

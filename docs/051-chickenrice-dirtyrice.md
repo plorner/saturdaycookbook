@@ -4,6 +4,8 @@
 
 This is a one-pan chicken dish that builds lots of flavor in the pan by searing the chicken thighs in stainless steel, then letting the rice absorb the flavors of the chicken juice.
 
+<img src="images/searedthighsinpan_wide.jpg" alt="" width="60%" style="display: block; margin: auto;" />
+
 ## Ingredients
 
 **Protein**
@@ -35,6 +37,8 @@ For the crispiest results, either leave the chicken thighs skin-side up in the f
 ## Recipe
 
 The hardest part of this recipe is trusting the process: it's really hands off! After you've let the chicken skin dry either in the fridge or on some paper towels (getting the skin dry is key for crispy skin), put them face down in a COLD stainless steel pan. Why cold? Because we want to let the skin warm up slowly so that all the fat from the skin renders out and crisps up the thighs. Bring the pan to a medium to medium-high heat, and wait until the chicken thighs are almost completely cooked through. You'll know it's almost there when the chicken skin naturally unsticks from the pan and slides around without any effort.^[This is why drying the skins before hand is critically important.] Flip the chicken thighs over to finish cooking - we're going by 80-20 or 90-10 rule here, where almost all of the cooking happens on one side.
+
+<img src="images/coldpansearthighs.jpg" alt="" width="40%" style="display: block; margin: auto;" />
 
 Once the chicken is done cooking, remove from the pan and add 2 cups of rice (or orzo pasta) to the pan. Stir the rice so that the remaining chicken juices and fat have evenly coated the rice (or as much as possible), then toss in the seasonings so that they "bloom" very briefly in the pan with the chicken fat and rice. This shouldn't take much longer than 30 seconds, and in fact going longer risks burning the seasonings. At this point, add 4 cups of water (preferrably chicken stock) and bring to a boil.^[Feel free to use the trick where you just add water and add Better than Boullion and stir in the pan, rather than keeping a warm pot of stock on the side.] Once you've achieved a boil, reduce the heat to a simmer and cover for approximately 20 minutes. You're better off leaving the lid on the whole time and not peeking, but if you're worried you can take a look and add some extra stock if it seems to have evaporated without fully cooking the rice.
 

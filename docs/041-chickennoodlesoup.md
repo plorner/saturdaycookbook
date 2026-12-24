@@ -4,6 +4,8 @@
 
 This is the DIY version of the classic Campbell's chicken noodle soup. It's really hard to go back to the canned stuff after you've had this - which is saying something because that stuff always tasted the best before I tried this recipe. The best part? You can do the whole thing in one pot! We're keeping it traditional with carrots, celery, and onions, but this recipe is flexible if you've got other vegetables you want to throw in - parsnips, leeks, bell pepper, squash, okra etc.^[Those latter two are useful because the "sticky" compounds in them will give the soup an extra silky texture at the end.] This recipe really is great for using leftover vegetables that would otherwise go to waste.
 
+<img src="images/finishedchickensoupinpot_wide.jpg" alt="" width="60%" style="display: block; margin: auto;" />
+
 ## Ingredients
 
 **Meat**

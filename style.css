@@ -12,3 +12,7 @@ pre {
 pre code {
   white-space: inherit;
 }
+
+.inline-figure {
+  border: none !important;
+}
