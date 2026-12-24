@@ -39,7 +39,7 @@ knitr::include_graphics("images/finishedpotroast_wide.jpg")
 
 ## Prep
 
-Dry brining the chuck roast will improve the quality of the roast quite a bit, and it doesn't take much time, so I'm *not* going to list this as an extra step. Put it on a plate with paper towels to soak up any liquid, or put it on a wired baking rack so that air can circulate around the roast and dry out the outside. All these steps will ensure you get a great sear on the roast before it goes into the oven. 
+Dry brining the chuck roast will improve the quality of the roast quite a bit, and it doesn't take much time, so I'm *not* going to list this as an extra step. Put it on a plate with paper towels to soak up any liquid, or put it on a wired baking rack so that air can circulate around the roast and dry out the outside. All these steps will ensure you get a great sear on the roast before it goes into the oven. If your pot isn't big enough to fit the chuckroast, you can cut it in half and sear them separately.
 
 ```{r echo=FALSE, out.width="40%", fig.align="center"}
 knitr::include_graphics("images/chuckonwirerack.jpg")
@@ -49,7 +49,7 @@ Rough chop the vegetables - about one-inch chunks will work well to ensure they 
 
 ## Recipe
 
-Begin by setting the oven to 350 degrees before starting at the stove so that it'll be ready to transfer the pot to the oven. Bring the dutch oven to a medium-high heat before adding cooking oil. Pat the roast down with paper towels one last time, and once the oil has just started to smoke, sear the roast on each side for at least a few minutes, until a golden crust has developed on each side.
+Begin by setting the oven to 350 degrees before starting at the stove so that it'll be ready to transfer the pot to the oven. Bring the dutch oven to a medium-high heat before adding cooking oil. Pat the roast down with paper towels one last time, and once the oil has just started to smoke, sear the roast on each side for at least a few minutes, until a golden crust has developed on each side. 
 
 ```{r echo=FALSE, out.width="40%", fig.align="center"}
 knitr::include_graphics("images/searedchuck.jpg")

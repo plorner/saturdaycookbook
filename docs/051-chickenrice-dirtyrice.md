@@ -13,7 +13,7 @@ This is a one-pan chicken dish that builds lots of flavor in the pan by searing 
 - 4 chicken thighs (skin-on, bone-in)
 - 2 cups of rice
 
-**Spice Rack**
+**Seasonings**
 
 - 1/2 tbsp onion powder
 - 1/2 tbsp garlic powder
@@ -40,7 +40,7 @@ The hardest part of this recipe is trusting the process: it's really hands off! 
 
 <img src="images/coldpansearthighs.jpg" alt="" width="40%" style="display: block; margin: auto;" />
 
-Once the chicken is done cooking, remove from the pan and add 2 cups of rice (or orzo pasta) to the pan. Stir the rice so that the remaining chicken juices and fat have evenly coated the rice (or as much as possible), then toss in the seasonings so that they "bloom" very briefly in the pan with the chicken fat and rice. This shouldn't take much longer than 30 seconds, and in fact going longer risks burning the seasonings. At this point, add 4 cups of water (preferrably chicken stock) and bring to a boil.^[Feel free to use the trick where you just add water and add Better than Boullion and stir in the pan, rather than keeping a warm pot of stock on the side.] Once you've achieved a boil, reduce the heat to a simmer and cover for approximately 20 minutes. You're better off leaving the lid on the whole time and not peeking, but if you're worried you can take a look and add some extra stock if it seems to have evaporated without fully cooking the rice.
+Once the chicken is done cooking, remove from the pan and add 2 cups of rice (or orzo pasta) to the pan. Stir the rice so that the remaining chicken juices and fat have evenly coated the rice (or as much as possible), then toss in the seasonings in the pan with the chicken fat and rice so that they bloom. This shouldn't take much longer than 30 seconds, and in fact going longer risks burning the seasonings. At this point, add 4 cups of water (preferably chicken stock) and bring to a boil.^[Feel free to use the trick where you just add water and add Better than Boullion and stir in the pan, rather than keeping a warm pot of stock on the side.] Once you've achieved a boil, reduce the heat to a simmer and cover for approximately 20 minutes. You're better off leaving the lid on the whole time and not peeking, but if you're worried you can take a look and add some extra stock if it seems to have evaporated without fully cooking the rice.
 
 Fluff the rice with a fork when the rice is finished, and season with extra salt and pepper (or your preferred seasoning mix) to taste. Feel free nestle the chicken thighs in the pan with the rice if you think they need to be reheated a little bit, but keep the skin side up so you don't ruin the crispy skin! 
 
@@ -73,7 +73,7 @@ This is an easy, one-pan meal that is a great way to use up leftover vegetables 
 - 1-2 hot peppers (extra if desired - chili and/or jalapeno)
 - 4-5 green onions (extra - to be thrown in at the end, with tops saved for garnish)
 
-**Spice Rack**
+**Seasonings**
 
 - 1 tbsp cumin
 - 1 bay leaf (extra)

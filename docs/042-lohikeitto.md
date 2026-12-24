@@ -1,12 +1,12 @@
-# Lohikeitto
+# Creamy Salmon Chowder
 
-This delicious salmon chowder is the national dish of Finland, and it's not hard to see why! It's packed with flavor, and it's the sort of rich, comforting soup that's perfect for chilly nights. It also happens to come together VERY quickly, with only a few vegetables to dice and salmon that will cook very quickly in the creamy broth we're building in the pot.
+This delicious salmon chowder, Lohikeitto, is the national dish of Finland, and it's not hard to see why! It's packed with flavor, and it's the sort of rich, comforting soup that's perfect for chilly nights. It also happens to come together VERY quickly, with only a few vegetables to dice and salmon that will cook very quickly in the creamy broth we're building in the pot.
 
 <img src="images/finishedlohikeitto_wide.jpg" alt="" width="60%" style="display: block; margin: auto;" />
 
 ## Ingredients
 
-**Meat**
+**Protein**
 
 - 2 lbs salmon (skinless)
 

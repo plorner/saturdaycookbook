@@ -1,8 +1,8 @@
 # The Easiest, Cleanest Frying for Fish, Shrimp, etc.
 
-Frying fish and shrimp is one of the best ways to ensure that they remain juicy and flavorful. Unfortunately, frying usually conjures up images of multiple trays for breading, meaing a whole lot of setup for flour, the egg wash, and breading. Maybe it's good that it's such a pain to properly do the breading for a schnitzel, because it's probably best enjoyed in moderation.
+Frying fish and shrimp is one of the best ways to ensure that they remain juicy and flavorful. Unfortunately, frying usually conjures up images of multiple trays for breading, meaning a whole lot of setup for flour, the egg wash, and breading. Maybe it's good that it's such a pain to properly do the breading for a schnitzel, because it's probably best enjoyed in moderation.
 
-**This recipe for fried shrimp is great because it involves getting just two things dirty - a mixing bowl to prep the fish or shrimp, and a Ziploc bag you can throw out right after you're done.** No big tray of flour that goes unused (and CAN'T be resued), no wasting four eggs just to do egg washes, and no mountain of bread crumbs that (again) can't even be repurposed because it's already touched raw meat.
+**This recipe for fried shrimp is great because it involves getting just two things dirty - a mixing bowl to prep the fish or shrimp, and a Ziploc bag you can throw out right after you're done.** No big tray of flour that goes unused (and CAN'T be resued), no wasting four eggs just to do egg washes, and no mountain of bread crumbs that (again) can't even be repurposed because it's already touched raw fishF.
 
 <img src="images/friedshrimpfinished.jpg" alt="" width="60%" style="display: block; margin: auto;" />
 

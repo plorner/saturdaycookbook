@@ -1,0 +1,943 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{book}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[]{natbib}
+\bibliographystyle{apalike}
+\usepackage{booktabs}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={It's Saturday! A Son's Guide to Simple{,} Low-Kitchen-Impact Cooking},
+  pdfauthor={Dr.~Paul S Orner},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{It's Saturday! A Son's Guide to Simple, Low-Kitchen-Impact Cooking}
+\author{Dr.~Paul S Orner}
+\date{2026-12-23}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{1}
+\tableofcontents
+}
+\chapter*{It's Saturday! A Son's Guide to Simple, Low-Kitchen-Impact Cooking}\label{its-saturday-a-sons-guide-to-simple-low-kitchen-impact-cooking}
+\addcontentsline{toc}{chapter}{It's Saturday! A Son's Guide to Simple, Low-Kitchen-Impact Cooking}
+
+\begin{center}\includegraphics[width=0.8\linewidth]{images/adultsoninthekitchenrecolor_fatter} \end{center}
+
+A collection of simple recipes that taste great, come together easily, and don't make a mess!
+
+This collection of recipes comes from a son's realization that 1) he loved cooking for the people he loves and 2) the people he loves aren't so in love with the state of the kitchen when he's done. His wife has affectionately dubbed his kitchen persona ``Hurricane Paul,'' and things came to a head when Mom boldly declared: ``You're not cooking tomorrow!'' But what was tomorrow? ``It's SATURDAY!'' And that was that.
+
+This is a collection of recipes that are easy to follow and packed with flavor, but just as importantly won't wreak havoc on a dear mother's kitchen. There are no obscure ingredients, and no special kitchen appliances will pop up in these instructions. Most of them involve just one pot. Optional steps that ``zhuzh up'' a recipe are included, but when life is busy (or you're just having one of those days) the base recipes will never fail to satisfy.
+
+This is a small way of paying back a loving wife and mother who worked for years, yet never failed to put dinner on the table for her family each night. It reflects a sustained effort to try out multiple approaches to classic recipes, figuring out when shortcuts don't hurt too much, and which steps of a recipe simply can't be omitted.
+
+And to my loving wife: I'm sorry again about that time crab ended up on the ceiling. It won't happen again. Probably\ldots{}
+
+With love,
+Hurricane Paul
+
+\chapter*{Intro to Low-Kitchen-Impact Cooking}\label{intro-to-low-kitchen-impact-cooking}
+\addcontentsline{toc}{chapter}{Intro to Low-Kitchen-Impact Cooking}
+
+So what does ``low impact'' mean when it comes to the kitchen? Basically, it means that you're getting the most bang for your buck - ie the time spent in the kitchen. Prep is minimal, the number of pots and pans is minimal, and you're never getting just one meal for all the time you spent at the stove. Let's get introduced to the ``Ten Commandments'' of low impact cooking.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \emph{Time spent prepping is kept to a minimum}
+\end{enumerate}
+
+Low-kitchen-impact cooking doesn't involve extensive prep time. Is strew meat on sale at the grocery store? And it's already cubed and ready for the pot? Grab it. Baby gold potatoes don't require dicing or peeling - let's get them involved as well.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  \emph{Cooking implements are few and far between}
+\end{enumerate}
+
+While we're at it, the implements you need for prepping food should be minimal as well. Don't pull out the food processor. Don't get a mandolin.\footnote{Many thumbs were sliced to bring us this information.} Don't do anything that involves reaching for more than the following two tools:
+
+\begin{itemize}
+\tightlist
+\item
+  a knife for dicing
+\item
+  a vegetable peeler
+\end{itemize}
+
+That's it. Occasionally I'll ask you to grab the pasta strainer or a masher for potatoes, but if the number of kitchen implements you're dirtying up is making you dread cleanup, you're not doing low impact cooking.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  \emph{All the cooking happens in either one pot or one pan}
+\end{enumerate}
+
+Low-kitchen-impact cooking means that you're never getting extra pots and pans dirty. Only one pot or pan that's actively being used. At most, there's a second pot being used to heat up pasta. That's it.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{3}
+\tightlist
+\item
+  \emph{Limited ingredients that are accessible and don't spoil}
+\end{enumerate}
+
+I'll be honest, the ingredients here are going to involve a few usual suspects. There are a few workhorse ingredients that will end up in most of the dishes here, meaning there are very few cases where you're far off from one of the recipes here. Carrots, celery, and yellow onion are the base of countless tasty soups, stews, and braises, and they won't wilt in the fridge if you look at them wrong.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{4}
+\tightlist
+\item
+  \emph{No need to scale up, these recipes WILL give you a few meals}
+\end{enumerate}
+
+One of the keys of Low-kitchen-impact cooking is getting the most out of every time you fire up the oven. For most of these recipes, you'll naturally have enough for a few servings' worth of leftovers. That means you get delicious, home-cooked meals two or three more times, and all it takes is a few minutes in the microwave.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\tightlist
+\item
+  \emph{Hands off cooking that doesn't chain you to the stove}
+\end{enumerate}
+
+Another important point: none of these meals should have you feeling like you're tethered to the kitchen. Dutch oven recipes that can go into the oven or slowly simmer on the stove are a great way to avoid feeling like you can't really get out of ``cooking mode'' until it's finally done.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{6}
+\tightlist
+\item
+  \emph{Decide when you've got time to get the A, and when the B+ is okay}
+\end{enumerate}
+
+For all of these recipes, you'll note a few extra steps you can take to take your B+ meal to an A. Do you \emph{need} to do it? No.~Would it be nice if you've got some extra time (or you're cooking to impress)? Sure. Extra steps are included with recipes if you have the time or energy, but none of these recipes will let you down if you do the simple version. And to be clear, I'm not including \emph{any} extra steps unless they really do make a noticeable difference.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{7}
+\tightlist
+\item
+  \emph{Simple grains and starches that supplement cooking and round out a full meal}
+\end{enumerate}
+
+Almost all of these recipes are going to involve building flavor in the pot or pan with a protein and healthy servings of vegetables. To reduce the amount of work going into side dishes, both in terms of prep and time management, we're going to rely on pasta, rice, and potatoes to round out our meals - and soak up all the flavor you're building in the pot! That's also what makes reheating leftovers so easy: reheating beef stew with a healthy serving of brown rice isn't just easy, it's a full meal!
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{8}
+\tightlist
+\item
+  \emph{Reduced use of prep plates and utensils to keep cleanup easy}
+\end{enumerate}
+
+Remember the first time you saw Julia Child's \emph{bœuf bourguignon} involved blanching bacon, wiping out pots only to get them dirty again, and sprinkling onion shavings onto the floor just to enrage your wife?\footnote{Last bit might be specific to me.} Low impact cooking is not going to make you a world renowned chef. That is okay. We're going to make a few decisions that won't win us a Michelin star, but they will make life a lot easier!
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{9}
+\tightlist
+\item
+  \emph{An accessible cookbook that respects your time (that's me!)}
+\end{enumerate}
+
+It's never been easy to find a plethora of online recipes from brilliant chefs, hip YouTube influencers, and loving home cooks. Unfortunately, a lot of these websites are cluttered with ads, and many of them purposely drag things out to increase ad revenue, almost like they're hiding the good stuff from you! This cookbook is an ebook that you can quickly navigate using hyperlinks. Click the footnote at the end of this sentence to see what I mean.\footnote{Clicking the footnotes will bring up floating tips and tricks} It has a searchbar you can use to look through the whole cookbook. AND it's totally ad free! Call that payback for carrying me for 9 months - solid work by the way.
+
+\part*{Dutch Oven recipes for the oven}\label{part-dutch-oven-recipes-for-the-oven}
+\addcontentsline{toc}{part}{Dutch Oven recipes for the oven}
+
+\chapter{Guinness Beef Stew}\label{guinness-beef-stew}
+
+This is a classic, and no one who tastes it will ever believe how easy it is. Do you \emph{need} to use Guinness (or another stout) for the broth? No, but it adds a whole bunch flavor that takes this beef stew above and beyond. One can or bottle is enough, and you can top up with a little bit of chicken stock if you think the liquid is a little short.
+
+\begin{center}\includegraphics[width=0.6\linewidth]{images/beefstew_wide} \end{center}
+
+\section{Ingredients}\label{ingredients}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  2.5 lbs chuck roast OR stew meat\footnote{Tyler's dad works as a meat cutter and uses this for great beef stews. Online foodies will insist these off cuts are awful and you should ALWAYS buy chuck. I think this opinion was more popular before beef prices really took off!}
+\end{itemize}
+
+\textbf{Vegetables}
+
+\begin{itemize}
+\tightlist
+\item
+  2 yellow onions
+\item
+  4 ribs of celery
+\item
+  5-6 whole carrots
+\item
+  1-2 lbs Baby Dutch gold potatoes\footnote{These make life easier because 1) you don't need to peel these and 2) as a waxy potato you don't need to worry about them falling part if the stew takes longer than you expected.}
+\item
+  3-4 cloves garlic
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  1 bay leaf
+\item
+  1 tbsp garlic powder
+\item
+  1 tbsp onion powder
+\item
+  1/2 tbsp black pepper
+\item
+  Worcestershire Sauce
+\item
+  2 tbsp tomato paste (extra)
+\item
+  1/2 tbsp paprika / smoked paprika (extra)
+\end{itemize}
+
+\textbf{Other Ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  1 can/bottle of Guinness stout
+\item
+  2 cups chicken stock (to supplement beer for stewing liquid)\footnote{Most recipes tell you to have the stock warmed in a pot so you can pour / whisk it into the vegetables and beef. Microwaving water and dropping some Better than Boullion in there works just as well. See \hyperref[shortcut-chicken-stock]{Shortcut Chicken Stock}.}
+\item
+  1 tbsp flour
+\item
+  canola/vegetable oil
+\end{itemize}
+
+\section{Prep}\label{prep}
+
+If you're using chuck roast, start by dicing it into 2-inch cubes. They'll cook for a while, so leaving them larger is okay. Sprinkle a generous amount of kosher salt onto the cubed beef.
+
+\emph{Giving the beef lots of time to absorb the salt for a dry brine is a nice extra step.} A few hours is great, but any amount of time helps. If you're using stew meat, this step is easier because you don't need to get the cutting board out and can just mix the beef and salt in a bowl straight out of the package. See \hyperref[dry-brining]{Dry Brining} for a full explanation.
+
+Rough chop the vegetables - they're going to be stewing for quite a while, so there's no need to finely dice them. It's better to used fresh garlic, but I won't judge if you use garlic from the jar!\footnote{I will actually, but such is life.} If you're using a prep bowl to keep all the vegetables together, put the bay leaf in there with them. They can take more punishment than the rest of your spice rack items.
+
+This'll go more quickly if you have the beer at room temperature.
+
+\section{Recipe}\label{recipe}
+
+Start by setting the oven to 275 so that it's ready for the stew when we're done prepping it on the stove. Bring your dutch oven to medium-high heat - we want it nice and hot to get a good sear on the beef. Sear the cubed beef in batches, as overcrowding the pot will prevent you from getting the really good sear that builds up flavor in the pot. Searing the beef cubes in batches might seem like a prime candidate for ``nice extra step.'' It's not. Searing the beef adds so much extra flavor to the stew that I can't in good conscience relegate to the extra steps category. That's also why we're using canola/vegetable oil. We want an oil that can withstand the high heat we're using to sear the beef. Oils with a low smoke point will smoke you out of the kitchen if you do this step right, or even ignite!
+
+\includegraphics[width=0.4\linewidth]{images/preppingtosearbeefcubes}
+\includegraphics[width=0.4\linewidth]{images/searedbeef}
+
+\emph{This part is extra though: if there are a few big wads of fat in your chuck roast, cut them off and render the fat in the dutch oven as you bring it to heat.} This will let you sear the beef in the rendered fat and give you ``more beef per beef.''
+
+Once you've finished searing the beef, saute the vegetables in the pot, reducing the heat (and adding extra oil if necessary). Once the vegetables have softened and the heat in the pot is reduced, add your spices and seasonings. We just want to toast them a little bit to release the flavor. Before too long, add in the flour as well. This will help cook off some of the flour taste, as well as thicken the base of our stew as we simmer down all the beer and stock. Don't go too long, as we don't want the flour to burn.
+
+After incorporating the flour (so that you don't see any flour chunks in the vegetables and it seems dispersed throughout the pot), pour in your beer. It's going to foam up, and we want to cook it until most of the alcohol has cooked off (you don't get that bitter hint of alcohol vapors when you lean over the pot).\footnote{Alcohol doesn't cook off as thoroughly as we're led to believe, and on its own it actually has a fairly bitter taste. Cooking off the alcohol will greatly improve the flavor of the stew.} Cooking the alcohol off is easier at this point, which is why we're adding the beer first, THEN the stock in the next step.
+
+At this point, it's time to add the beef back into the pot - don't forget all the beef juices that may have seeped out onto the plate! Now's the time to top up with chicken stock until the beef is ALMOST covered by the liquid. Give the pot one last good stir, and transfer to the oven (which will have come to temperature while we prepared the stew on the stove). You CAN finish the stew on the stove, but putting it in the oven will 1) cook the stew more evenly (helping us avoid burnt bits on the bottom) and 2) make it easier to wander away from the kitchen without worrying about micromanaging the burner strength. Start with the dutch oven lid slightly askew to let some of the liquid evaporate. At 275, we're probably looking at 3-4 hours before the beef is fork tender. Cover the pot entirely if you think it's evaporating too quickly, or leave it uncovered entirely at the end to help it thicken up.
+
+When you're about 2 hours in, add your dutch golden potatoes - they're waxy potatoes and won't collapse like russets even if you punish them a little too long in the oven. No need to peel them either - just wash them before you put them in the pot, and if you cut them in half the smaller pieces will soak up more of the flavor. Traditionally, Guinness beef stew would probably be served with mashed potatoes, or you could serve it over rice. Adding the potatoes into the pot will let them soak up the flavor and help us avoid using another pot, but if you have time and want to go all out, feel free to use the mash potato recipe.\footnote{hyperlink to be added}
+
+\section{Online recipes to check}\label{online-recipes-to-check}
+
+Once again, refer to Nagi's excellent work: \href{https://www.recipetineats.com/irish-beef-and-guinness-stew/}{Irish Guinness Beef Stew}
+
+Adam Ragusea is another ``usual suspect'' in our lineup of practical YouTube chefs with simple, flavor-packed recipes: \href{https://www.youtube.com/watch?v=p53xab3c3tg}{Easy Big Beef Stew}
+
+\chapter{Yankee Pot Roast}\label{yankee-pot-roast}
+
+This is a classic pot roast that comes together in one pot. While it takes a while to cook low and slow in the oven, it's fairly hands off, and prep time is pretty minimal thanks to the fact that the vegetables only need a rough chop - it'll prevent them from falling apart during the long cooking time!
+
+\begin{center}\includegraphics[width=0.75\linewidth]{images/finishedpotroast_wide} \end{center}
+
+\section{Ingredients}\label{ingredients-1}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  2.5-3 lbs chuck roast
+\end{itemize}
+
+\textbf{Vegetables}
+
+\begin{itemize}
+\tightlist
+\item
+  1 stalk celery
+\item
+  2 yellow onions
+\item
+  1 lb carrots
+\item
+  5-6 cloves garlic
+\item
+  1 lb baby Dutch gold potatoes
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  1 tbsp garlic powder
+\item
+  1 tbsp onion powder
+\item
+  1/2 tbsp black pepper
+\item
+  1 tsp thyme
+\item
+  1/2 tbsp smoked paprika (extra)
+\item
+  1 tbsp Worcestershire sauce (extra)
+\item
+  1 tbsp tomato paste (extra)
+\item
+  1/4 cup flour (optional for thicker gravy)
+\end{itemize}
+
+\textbf{Other Ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  1 qt chicken/beef stock
+\item
+  1-2 cups red wine (extra in place of stock)
+\item
+  cooking oil
+\end{itemize}
+
+\section{Prep}\label{prep-1}
+
+Dry brining the chuck roast will improve the quality of the roast quite a bit, and it doesn't take much time, so I'm \emph{not} going to list this as an extra step. Put it on a plate with paper towels to soak up any liquid, or put it on a wired baking rack so that air can circulate around the roast and dry out the outside. All these steps will ensure you get a great sear on the roast before it goes into the oven. If your pot isn't big enough to fit the chuckroast, you can cut it in half and sear them separately.
+
+\begin{center}\includegraphics[width=0.4\linewidth]{images/chuckonwirerack} \end{center}
+
+Rough chop the vegetables - about one-inch chunks will work well to ensure they don't break apart during the long cook time. Instead of dicing the onions, only cutting them along the grain of the onions (so you get crescent-shaped slices) will work.
+
+\section{Recipe}\label{recipe-1}
+
+Begin by setting the oven to 350 degrees before starting at the stove so that it'll be ready to transfer the pot to the oven. Bring the dutch oven to a medium-high heat before adding cooking oil. Pat the roast down with paper towels one last time, and once the oil has just started to smoke, sear the roast on each side for at least a few minutes, until a golden crust has developed on each side.
+
+\begin{center}\includegraphics[width=0.4\linewidth]{images/searedchuck} \end{center}
+
+Once you've built up a nice crust on each side, set the roast aside to rest on a plate (to ensure you don't lose any of the juices that will seep out). Toss the vegetables (except for the potatoes) into the pot, adding more cooking oil if necessary, and season with salt. After a minute, enough moisture should have come out of the vegetables to allow you to scrape up any brown bits in the bottom of the pan - we want these mixed in for the braising process!
+
+\begin{center}\includegraphics[width=0.4\linewidth]{images/sautevegetables} \end{center}
+
+Once the vegetables have softened to an extent, mix in the seasonings, garlic, and tomato paste if using. if adding flour, this is the time to add it. At this point there will be more moisture in the pot, so you don't need to worry about the garlic and seasonings burning, but it doesn't hurt to lower the heat while adding the vegetables.
+
+Once the seasonings have bloomed, add the wine first if using both wine and stock. Once the wine and/or stock are in the pot, stir to mix the flour and seasonings evenly. It's better to cook some of the alcohol off at this stage, before the stock goes into the pot. Simmer the wine until the bitterness of the alcohol vapors is largely gone, then add enough stock so that there's about 1/2 quart of liquid in the pot.
+
+At this point, return the chuck roast to the pot, making sure to include any juices that have seeped out onto the resting plate. Nestle the roast on top of the vegetables, and add stock so that the level of liquid is about halfway up the roast. Bring the braising liquid to a boil, then cover the dutch oven (with the lid slightly gapped) and transfer to the oven.
+
+\begin{center}\includegraphics[width=0.4\linewidth]{images/chuckontopofvegetables} \end{center}
+
+The pot roast will go for about 4-5 hours, with only two steps during the cooking process. First, it's best to rotate the roast about halfway through the cooktime. Second, when there's about an hour left until the roast is done (the meat should be oh-so-close to pulling apart with just two forks), add the potatoes on the top layer. You can also completely remove the lid from the dutch oven at this point - unless it looks like the liquid has already reduced enough. Some people like having a thinner braising liquid to ladle over the pot roast, while others prefer a gravy. Serve as you prefer!
+
+\emph{Note: if you ever find that the braising liquid hasn't reduced nearly enough, you always have the option of removing the roast and most of the vegetables from the pot and simply reducing on the stove until you're satisfied. Adjusting the lid once or twice in the oven will let you control how much it reduces fairly well.}
+
+\section{Online recipes to check}\label{online-recipes-to-check-1}
+
+Babish has a \href{https://www.youtube.com/watch?v=RVx90rTJIzc}{great pot roast recipe} that delivers every time, although it has a shorter cook time at a higher temperature. I prefer to go lower and slower, but if you're strapped for time this will set you right!
+
+Nagi's \href{https://www.recipetineats.com/slow-cooker-beef-pot-roast/}{pot roast recipe} is also worth checking out, although the servings on this recipe are a lot larger, and you be prepared to wait longer (8 hours) if you want to achieve her splendidly tender results.
+
+\part*{Dutch Oven recipes for the stove}\label{part-dutch-oven-recipes-for-the-stove}
+\addcontentsline{toc}{part}{Dutch Oven recipes for the stove}
+
+\chapter{Classic Chicken Noodle Soup}\label{classic-chicken-noodle-soup}
+
+This is the DIY version of the classic Campbell's chicken noodle soup. It's really hard to go back to the canned stuff after you've had this - which is saying something because that stuff always tasted the best before I tried this recipe. The best part? You can do the whole thing in one pot! We're keeping it traditional with carrots, celery, and onions, but this recipe is flexible if you've got other vegetables you want to throw in - parsnips, leeks, bell pepper, squash, okra etc.\footnote{Those latter two are useful because the ``sticky'' compounds in them will give the soup a thicker texture at the end.} This recipe really is great for using leftover vegetables that would otherwise go to waste.
+
+\begin{center}\includegraphics[width=0.6\linewidth]{images/finishedchickensoupinpot_wide} \end{center}
+
+\section{Ingredients}\label{ingredients-2}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  1 whole chicken \textasciitilde5lbs (with or without giblets)
+\end{itemize}
+
+\textbf{Vegetables}
+
+\begin{itemize}
+\tightlist
+\item
+  2 lbs whole carrots
+\item
+  2 lbs yellow onion
+\item
+  2 stalks celery
+\item
+  5-10 garlic cloves (to taste)
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  2 bay leaves
+\item
+  1 tbsp garlic powder
+\item
+  1 tbsp onion powder
+\item
+  1 tsp thyme
+\item
+  black pepper to taste
+\end{itemize}
+
+\textbf{Other ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  1/2 package of egg noodles or ditalini pasta
+\item
+  fresh dill / parsley to taste (extra, but adds lots of flavor!)
+\end{itemize}
+
+\section{Recipe}\label{recipe-2}
+
+Begin by putting the whole chicken in the pot (dutch oven works great for this) with the breast up, season generously with salt, and fill the pot until the chicken is almost covered. If your chicken includes giblets, feel free to throw them in for extra flavor, but keep the liver out - it'll add a bitter, metallic taste because of how long we're simmering it.\footnote{I like cooking the liver up separately because it's filled with nutrients, but it's okay if you think it's gross and get rid of it\ldots{}} Throw some vegetables into the pot as well. These are simply to flavor the broth and will be pulled out after the chicken is done cooking, so leave them in BIG chunks for convenience. Cutting a few celery ribs and carrots in half works well, and no need to dice the onion. Just cut it down the middle and throw it in the pot.
+
+\emph{A great tip from Adam Ragusea: if you rinse the bag first, then cut it open in the dutch oven, you can avoid spreading bacteria in the sink, PLUS all the juice in the chicken bag will go straight into the broth!}
+
+As it first comes to a simmer, lots of the ``scum'' will float to the top in a foam. A neat trick I saw on Youtube is to have the pot off center on the burner once it comes to a simmer. The stock will bubble more vigorously on the side that's hotter, and it'll push the scum to one corner of the pot. Neat, right?
+
+After you've skimmed the scum, adjust the burner to keep it at a light simmer when covered, then let the chicken poach for 1.5-2 hours. \emph{You'll know it's done when tugging at the leg separates it cleanly from the bird.} Pull the whole chicken out of the pot, and use a skimmer to remove the random vegetable chunks and chicken bits left floating around in the broth. Bon Appétit has a version of this recipe where you leave the thighs in the pot longer to cook the dark meat more thoroughly, but I don't find this strictly necessary. Give it a shot if you want though - it'll help if you're worried about overcooking the breast meat, and the dark meat can take the extra punishment!
+
+While the chicken is poaching, you'll have plenty of time to dice up a hearty amount of vegetables - this time in bite-sized pieces you'd like in a soup. It might seem like a lot of vegetables, but this recipe makes A LOT of chicken noodle soup, plus the vegetables will get smaller as they cook and release some of their moisture into the broth - adding more flavor to the broth as well! Let the vegetables cook for about an hour or so at a simmer. Towards the end of that hour, add the egg noodles or ditalini to the soup - both of these cook pretty quickly, and they'll soak up all the flavor from the broth!\footnote{When planning for leftovers, keep in mind that the pasta will continue to absorb broth, resulting in those huge, tender egg noodles you're used to having in the Campbell's soup version.}
+
+Conveniently, this gives the chicken time to cool so that you can pull the meat of the bones with your hands. You can tear the chicken up to throw back in the pot as well, or shred it with forks. You can also dice it with a knife if you'd prefer - no wrong answers here, but I typically shred the dark meat by hand and cut the breast meat into bite-sized chunks with a chef's knife.
+
+Once the vegetables and pasta are done cooking, season the soup to taste with salt and pepper. If you're using dill and/or parsley, now's the time to finely mince it and throw it into the soup. Add the chicken back at the end - it's already fully cooked, and cooking the small white meat pieces any more can risk drying them out. Taste one last time to see if you need a bit more salt (with how much broth and how many vegetables went into the soup, you might be surprised at how much salt you can add without going overboard), and enjoy a delicous bowl of homemade chicken noodle soup!
+
+\section{Online recipes to check}\label{online-recipes-to-check-2}
+
+This recipe is something I've arrived at after testing two simple (but very flavorful) chicken soup recipes.
+
+Adam Ragusea's \href{https://www.youtube.com/watch?v=xudhMRXvJI0}{Chicken Soup 101} is the main inspiration here, and it's a video I went back to countless times - great for a visual guide to follow along if you're unsure.
+
+I really like the Bon Appétit \href{https://www.youtube.com/watch?v=qRcCSNdGdKM}{Chicken Noodle Soup}. I've listed their use of dill as ``extra'' above, but I think it really takes the soup to the next level, so make a point to throw it in there. This recipe is a LITTLE more involved than what I've laid out here, but worth a watch if you're curious (and probably a more technically correct way of cooking the dark meat longer and avoiding overcooking the lean breast meat). \emph{Alternatively, their use of one pot to poach the chicken and a second pot to cook the soup in after straining the broth might help if you find there's too much gunk in the poaching pot to easily strain with just a skimmer.}
+
+\chapter{Creamy Salmon Chowder}\label{creamy-salmon-chowder}
+
+This delicious salmon chowder, Lohikeitto, is the national dish of Finland, and it's not hard to see why! It's packed with flavor, and it's the sort of rich, comforting soup that's perfect for chilly nights. It also happens to come together VERY quickly, with only a few vegetables to dice and salmon that will cook very quickly in the creamy broth we're building in the pot.
+
+\begin{center}\includegraphics[width=0.6\linewidth]{images/finishedlohikeitto_wide} \end{center}
+
+\section{Ingredients}\label{ingredients-3}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  2 lbs salmon (skinless)
+\end{itemize}
+
+If the salmon comes with the skin on, you can remove it easily by putting the salmon on a wire cooking rack in the sink and pouring some hot water over the skin side. You'll see the skin quickly shrivel up, and after a few seconds you'll be able to peel the skin off incredibly easily.\footnote{I learned this hack from a Navy guy a few years ago and have used it whenever I need to get the skin off of fish.}
+
+Sue Moran has a great trick for adding some extra salmon flavor to the broth: using the skin from the salmon to do a \href{https://theviewfromgreatisland.com/finnish-salmon-soup-lohikeitto-recipe/}{quick seafood stock}. Just put the salmon skin you peeled from the fish and put it in a seprate pot with two quarts of water. Simmer the skin in the water while you're prepping the rest of your ingredients, and you'll have a shortcut seafood stock that'll improve the taste of the chowder. You can add other vegetables like a rib or two of celery or a carrot if you'd like, but keep in mind that this shortcut stock is never going to pack the flavor of a dedicated vegetable/seafood stock.
+
+\textbf{vegetables}
+
+\begin{itemize}
+\tightlist
+\item
+  3-4 whole carrots
+\item
+  1.5-2 lbs potatoes (Yukon gold or baby Dutch golden)\footnote{This recipe goes pretty quickly, so using a floury potato like Russets is probably okay. They won't fall apart with how quickly this recipe comes together, but you will need to peel them.}
+\item
+  2 leeks (or 2 onions if you don't have leeks)
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  1/2 tsp allspice
+\item
+  salt and pepper to taste
+\end{itemize}
+
+\textbf{Other Ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  fresh dill
+\item
+  1/2-1 cup heavy cream
+\end{itemize}
+
+\section{Prep}\label{prep-2}
+
+If you're using the above step using the salmon skin to make the seafood stock, start with that step first. While that's simmering, you can peel your carrots and potatoes (if necessary) and wash your leeks.\footnote{Annette is the one who scolded me for not rinsing the leeks thoroughly enough. They grow in sandy soil and can be quite gritty, so rinse them AFTER you chop to ensure you get all the grit out!} For the size of the dice, go for the bite-sized chunks you'll want in your soup.
+
+Dice your salmon as well, again going for bite-sized chunks. This salmon is going to poach very quickly, so don't expect them to shrivel up a whole bunch! After you've diced the salmon, season the salmon generously with salt, and as a strange twist, sprinkle that allspice onto the salmon! Unexpected for a Scandinavian recipe, right? It adds a nice taste to the final chowder though.
+
+\section{Recipe}\label{recipe-3}
+
+Start by bringing your pot to a medium to medium-high heat before adding your cooking fat - traditionally butter, but cooking oil is fine as well. It's best practice to sweat the leeks/onions first, but if you dump all the vegetables in at once it's probably okay. Saute the vegetables for about 5-10 minutes, depending how high your heat is and whether or not it seems like they've softened up a bit. At this point, add either your shortcut seafood stock or 1.5 quarts of chicken stock.\footnote{As always, feel free to simply boil the water and save some cleanup by adding a tablespoon of Better than Bouillon to the pot instead.} Simmer the vegetables for 15-20 minutes, until the carrots and potatoes seem sufficiently tender.
+
+Once the vegetables are cooked to your liking, ensure your soup is at a gentle simmer and add the heavy cream and dill (a vigorous boil could scorch the cream, although it's probably a low risk compared to scorching milk). Now's also a good time to taste the broth for salt and season to taste. With your soup at a gentle simmer, add the salmon to the pot. It's only going to take a few minutes for the salmon to poach, 5 minutes if you want to be safe. Add a little extra salt, pepper, or even a dash of allspice if you like, and serve up a bowl of Finland that'll keep you warm the rest of the night!
+
+\section{Online recipes to check}\label{online-recipes-to-check-3}
+
+Most Lohikeitto recipes are pretty similar, but Sue Moran's \href{https://theviewfromgreatisland.com/finnish-salmon-soup-lohikeitto-recipe/}{recipe} is the clever approach that uses the salmon skin to DIY seafood stock on the fly (which most of us don't keep on hand). I use less heavy cream than most recipes I've seen online, mostly because I find the combination of all that butter for sauteing and the added heavy cream leads to a fatty layer on top of the soup.\footnote{I bet it tastes amazing though\ldots{}}
+
+\chapter{The Easiest, Cleanest Frying for Fish, Shrimp, etc.}\label{the-easiest-cleanest-frying-for-fish-shrimp-etc.}
+
+Frying fish and shrimp is one of the best ways to ensure that they remain juicy and flavorful. Unfortunately, frying usually conjures up images of multiple trays for breading, meaning a whole lot of setup for flour, the egg wash, and breading. Maybe it's good that it's such a pain to properly do the breading for a schnitzel, because it's probably best enjoyed in moderation.
+
+\textbf{This recipe for fried shrimp is great because it involves getting just two things dirty - a mixing bowl to prep the fish or shrimp, and a Ziploc bag you can throw out right after you're done.} No big tray of flour that goes unused (and CAN'T be resued), no wasting four eggs just to do egg washes, and no mountain of bread crumbs that (again) can't even be repurposed because it's already touched raw fishF.
+
+\begin{center}\includegraphics[width=0.6\linewidth]{images/friedshrimpfinished} \end{center}
+
+\section{Ingredients}\label{ingredients-4}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  1 lb shrimp, peeled and deveined\footnote{Save time by buying P\&D shrimp - we don't need the shells for stock for this recipe.}
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  1 tbsp Creole/Cajun seasoning
+\item
+  1/2 tbsp garlic powder
+\item
+  1/2 tbsp onion powder
+\end{itemize}
+
+\textbf{For the wet batter}
+
+\begin{itemize}
+\tightlist
+\item
+  1.5 tbsp mustard
+\item
+  1.5 tbsp hot sauce\footnote{You should probably use Tabasco or Crystal to be authentic, but Texas Pete's, Frank's will all work fine}
+\item
+  1 egg (extra but will help with the coating)
+\end{itemize}
+
+\textbf{Coating}
+
+\begin{itemize}
+\tightlist
+\item
+  2 cups flour (or 1 cup each of flour and cornmeal)
+\item
+  1 tbsp Creole/Cajun seasoning
+\item
+  1/2 tbsp garlic powder
+\item
+  1/2 tbsp onion powder
+\item
+  1/2 tbsp black pepper
+\end{itemize}
+
+\textbf{Other Ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  1 qt vegetable/canola oil
+\end{itemize}
+
+\section{Prep}\label{prep-3}
+
+Mix the ingredients for the wet batter so that they mustard, hot sauce, and egg can be poured over the shrimp. Then combine the peeled and deveined shrimp with the listed seasonings, and once the seasoning is evenly distributed, pour the wet batter mixture over the shrimp and toss so that everything is evenly coated. Leave the shrimp in the fridge for about half an hour so the acidic mustard and hot sauce can work their magic.\footnote{This quick marinade will help break the muscles down and prevent the shrimp from curling up and squeezing out all their moisture during cooking.}
+
+While the shrimp are marinating, prep the coating for the shrimp by combining all the ingredients in a Ziploc bag. Shake the bag vigorously to mix all the ingredients evenly. \emph{Don't squeeze the air out of the bag when you close it for this step or when we're coating the shrimp!} We want the contents to be able to jump and shake around for even coating.
+
+\section{Recipe}\label{recipe-4}
+
+While the shrimp are finishing marinating, heat a high smoke point oil (like vegetable or canola) in a pot or dutch oven, bringing the oil to 350 degrees. The heat retention of the dutch oven is great here, as it'll prevent the temperature of the oil from dropping too much during cooking.
+
+Once the shrimp are done marinating, take them out of the fridge and, a few at a time, place them in the Ziploc bag with the coating mix. We don't want to crowd the bag, otherwise we'll have trouble getting an even coating on all the shrimp. Most recipes tell you to let the shrimp rest out on a wire rack before frying, but these still come out great if you pluck them directly out of the bag and drop in the hot oil - just remember to shake off any excess coating before you drop them in. Smaller shrimp will finish in 2-3 minutes, but go closer to 4-5 minutes if you have larger shrimp.
+
+Scoop the shrimp out with a spider grater or slotted spoon, and let the oil return to 350 degrees. This will give you time to prep the next batch of shrimp, once again transferring them from the wet batter bowl to the plastic bag, shaking it up, and removing them - remembering to shake off any extra coating before you gently drop them into the hot oil.
+
+Serve with a few slices of lemon to squeeze over the shrimp, or serve with your favorite cocktail sauce (homemade sauce recipes are included in the links below).
+
+\section{Online recipes to check out}\label{online-recipes-to-check-out}
+
+Almost all of the recipes you'll find for this look pretty similar, although they'll vary the seasonings a little bit. Some will have you use only cornmeal, others insist on a 50-50 mix of flour and cornmeal. None of these recipes will steer you wrong.
+
+soulfoodcooking101 has a pretty \href{https://soulfoodcooking101.com/cajun-fried-shrimp/}{standard recipe for fried shrimp} that will always work. They might have a heavier hand with the Creole/Cajun seasoning than you prefer, so as always adjust accordingly or opt for a seafood seasoning with less heat.
+
+Creole Contessa has a similar recipe for \href{https://www.creolecontessa.com/2014/08/12/creole-fried-shrimp/}{fried jumbo shrimp}, although she's telling you to fry them a little longer given their size. 2-3 minutes is enough for smaller shrimp, but use her time of 4-5 minutes for larger shrimp.
+
+\part*{One-Pan Meals for the stove}\label{part-one-pan-meals-for-the-stove}
+\addcontentsline{toc}{part}{One-Pan Meals for the stove}
+
+\chapter{Crispy Chicken Thighs \& Rice}\label{crispy-chicken-thighs-rice}
+
+This is a one-pan chicken dish that builds lots of flavor in the pan by searing the chicken thighs in stainless steel, then letting the rice absorb the flavors of the chicken juice.
+
+\begin{center}\includegraphics[width=0.6\linewidth]{images/searedthighsinpan_wide} \end{center}
+
+\section{Ingredients}\label{ingredients-5}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  4 chicken thighs (skin-on, bone-in)
+\item
+  2 cups of rice
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  1/2 tbsp onion powder
+\item
+  1/2 tbsp garlic powder
+\item
+  1 bay leaf
+\item
+  1/8 tsp turmeric powder
+\item
+  salt and pepper to taste
+\end{itemize}
+
+\textbf{Other Ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  2 cups rice (or orzo)
+\item
+  4 cups water (chicken stock preferred)
+\end{itemize}
+
+\section{Prep}\label{prep-4}
+
+You generally won't be able to find boneless chicken thighs with the skin still on, so you'll probably need to get skin-on, bone-in thighs and debone them yourself.\footnote{If there are big chunks of skin hanging off the meat, feel free to cut them off and put them in the pan with the thighs so you have extra chicken fat rendering into the pan.} Then season both sides of the thighs with generous amounts of kosher salt. You can use salt and pepper on the not-skin side, but since most of the cooking will be done on the skin side you should avoid putting anything besides salt on the skin (other herbs and spices are likely to burn with how long they'll be searing).
+
+\emph{Some of the online recipes I list below don't debone the chicken thighs, so technically this is an extra step, but I do think it helps the thights cook more quickly and evenly.}
+
+For the crispiest results, either leave the chicken thighs skin-side up in the fridge, or let the thighs sit on paper towels - we want to absorb as much moisture from the skin as possible to get the thighs nice and crispy.
+
+\section{Recipe}\label{recipe-5}
+
+The hardest part of this recipe is trusting the process: it's really hands off! After you've let the chicken skin dry either in the fridge or on some paper towels (getting the skin dry is key for crispy skin), put them face down in a COLD stainless steel pan. Why cold? Because we want to let the skin warm up slowly so that all the fat from the skin renders out and crisps up the thighs. Bring the pan to a medium to medium-high heat, and wait until the chicken thighs are almost completely cooked through. You'll know it's almost there when the chicken skin naturally unsticks from the pan and slides around without any effort.\footnote{This is why drying the skins before hand is critically important.} Flip the chicken thighs over to finish cooking - we're going by 80-20 or 90-10 rule here, where almost all of the cooking happens on one side.
+
+\begin{center}\includegraphics[width=0.4\linewidth]{images/coldpansearthighs} \end{center}
+
+Once the chicken is done cooking, remove from the pan and add 2 cups of rice (or orzo pasta) to the pan. Stir the rice so that the remaining chicken juices and fat have evenly coated the rice (or as much as possible), then toss in the seasonings in the pan with the chicken fat and rice so that they bloom. This shouldn't take much longer than 30 seconds, and in fact going longer risks burning the seasonings. At this point, add 4 cups of water (preferably chicken stock) and bring to a boil.\footnote{Feel free to use the trick where you just add water and add Better than Boullion and stir in the pan, rather than keeping a warm pot of stock on the side.} Once you've achieved a boil, reduce the heat to a simmer and cover for approximately 20 minutes. You're better off leaving the lid on the whole time and not peeking, but if you're worried you can take a look and add some extra stock if it seems to have evaporated without fully cooking the rice.
+
+Fluff the rice with a fork when the rice is finished, and season with extra salt and pepper (or your preferred seasoning mix) to taste. Feel free nestle the chicken thighs in the pan with the rice if you think they need to be reheated a little bit, but keep the skin side up so you don't ruin the crispy skin!
+
+\section{Online recipes to check}\label{online-recipes-to-check-4}
+
+Kelly's Clean Kitchen has a great \href{https://kellyscleankitchen.com/2023/09/22/crispy-chicken-thighs/}{Crispy Chicken Thighs} recipe that never fails to deliver. We're adding a few extra steps on the backend to take advantage of the juices in the pan. There are lots of online chefs who highlight this technique of starting the chicken thighs skin down in a cold pan to get that extra crispy skin, and her video is pretty straightforward.
+
+I give Kelly top billing because I think her choice to debone the thighs beforehand makes this recipe come together more quickly and reliably, but the below are great as well:
+
+\emph{AllRecipes} also has a version of this \href{https://www.allrecipes.com/cold-pan-chicken-thigh-hack-11919312}{recipe} that uses a cast-iron pan instead of stainless steel.
+
+\emph{Steel Pan Guy,} in an unexpected plot twist, cooks his chicken thighs in a \href{https://www.youtube.com/watch?v=HKvwztMsTlg}{stainless steel pan}. His videos are great for highlighting the way that stainless steel cookware will let you know when it's time to flip by when the food naturally unsticks.
+
+\chapter{Dirty Rice}\label{dirty-rice}
+
+This is an easy, one-pan meal that is a great way to use up leftover vegetables in the fridge and leftover rice you might have from other meals (or Chinese takeout). I'm listing the recipe here with the most traditional vegetables (the Cajun trinity), but feel free to use other vegetables that will cook through during the simmer.
+
+\section{Ingredients}\label{ingredients-6}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  1 lb ground beef, pork, or chicken\footnote{Livers are traditional, but I know that won't fly with you}
+\end{itemize}
+
+\textbf{Vegetables}
+
+\begin{itemize}
+\tightlist
+\item
+  1 green bell pepper\footnote{green is most traditional for the Cajun trinity}
+\item
+  2-3 ribs celery
+\item
+  1 yellow onion
+\item
+  4-5 cloves garlic\footnote{or MORE if you really like garlic. Again, jar garlic is okay but won't be the same\ldots{}}
+\item
+  1-2 hot peppers (extra if desired - chili and/or jalapeno)
+\item
+  4-5 green onions (extra - to be thrown in at the end, with tops saved for garnish)
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  1 tbsp cumin
+\item
+  1 bay leaf (extra)
+\item
+  2-3 tbsp Creole/Cajun seasoning\footnote{start lower if you're worried about the level of heat, or omit the above hot peppers}
+\item
+  salt to taste
+\end{itemize}
+
+\textbf{Other Ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  1tbsp tomato paste (extra)
+\item
+  1 tbsp Worcestershire sauce
+\item
+  vegetable / canola oil
+\item
+  2 cups chicken stock
+\end{itemize}
+
+\section{Prep}\label{prep-5}
+
+Dice the vegetables so that they're somewhat small, but no need to go for a fine mince here - just to the same size so that they cook evenly while simmering. Mince the garlic cloves and leave aside from the other vegetables - we won't cook the garlic as long to avoid burning it.
+
+\section{Recipe}\label{recipe-6}
+
+Start by bringing a pan to medium-high heat. A stainless steel pan is better here because it'll get a better sear on the ground meat than nonstick, but the recipe will turn out fine either way. Add cooking oil to the pan, then add the ground meat - you can add it directly from the container and use the container to push the meat down firmly to spread it out and increase contact with the pan - this will keep your hands clean AND get a better sear on the meat! Sprinkle a generous amount of kosher salt onto the meat.
+
+Wait for the meat to start browning on one side. At that point you can start breaking the meat up with a spatula and add the cumin (there's enough moisture in the pan at this point that it shouldn't burn). Mix the cumin in thoroughly, then add your vegetables. Saute the vegetables for a few minutes until softeneed, slowly lowering the heat as necessary.
+
+Once the vegetables are softened, add the garlic, remaining seasonings, and tomota paste and hot peppers if using. Mix thoroughly - by this point the moisture released from the vegetables should have let you scrape up any browned bits from the pan so you can mix all of that flavor throughout the meat and vegetables. You'll only want to cook the garlic seasonings long enough to bloom the flavor - don't overcook or they'll burn!
+
+Once your vegetables are softened and the seasonings are bloomed, add the warm chicken stock and Worcestershire sauce.\footnote{As always feel free to add hot water and stir the Better than Boullion in on the stove.} Bring the pan to a boil, then reduce to a simmer and let the liquid reduce for approximately 30 minutes, or until the vegetables are thoroughly softened and the mixture in the pan retains just a thin layer of liquid on the bottom (we want some juices to remain for when we add the cooked rice in the next step). If you're adding green onions, this is the time to mix them in.
+
+Add the cooked rice to the pan and mix thoroughly, fluffing the rice with a spoon and incorporating the meat, vegetables, and remaining liquid evenly throughout the rice. The rice doesn't need to cook in the pan at all - just warm up as you adjust seasonings to taste. Add a last bit of salt, pepper, or Creole/Cajun seasoning as desired and serve!
+
+\section{Online recipes to check}\label{online-recipes-to-check-5}
+
+Isaac Toups has a great \href{https://gardenandgun.com/recipe/dirty-rice}{dirty rice recipe} that is a little more involved, but has a few extra flourishes if you have more time and want a richer dirty rice (from a bona fide Cajun)
+
+Note that the most authentic recipes for dirty rice will use chicken livers, but plenty of versions exist with ground beef. If using ground pork with seasonings or sausage meat, go a little bit easier on the seasonings until you know how much flavor is already in the pan.
+
+\part*{Easy roast recipes}\label{part-easy-roast-recipes}
+\addcontentsline{toc}{part}{Easy roast recipes}
+
+\chapter{Spatchcock Chicken \& Roast Vegetables}\label{spatchcock-chicken-roast-vegetables}
+
+This is an easy roast chicken recipe that takes advantage of spatchcocking the chicken to cook the chicken more evenly. Roasting the chicken over a bed of vegetables not only gives you a full meal of chicken and roast vegetables, but the vegetables cook in the chicken drippings for even more flavor!
+
+Spatchcocking involves cutting the spine out of the chicken so that the chicken can lie flat (breast up) and cook more evenly. This prevents the chicken breast from drying out, and yields an incredibly juicy chicken.
+
+\section{Ingredients}\label{ingredients-7}
+
+\textbf{Protein}
+
+\begin{itemize}
+\tightlist
+\item
+  \textasciitilde5 lb whole chicken (with or without giblets)
+\end{itemize}
+
+**Vegetables*
+
+\begin{itemize}
+\tightlist
+\item
+  1 lb carrots
+\item
+  1 lb parsnips
+\item
+  1 lb baby Dutch gold potatoes / turnips / rutabaga
+\end{itemize}
+
+\textbf{Seasonings}
+
+\begin{itemize}
+\tightlist
+\item
+  black pepper
+\item
+  dried thyme
+\item
+  fresh rosemary (extra)
+\end{itemize}
+
+\textbf{Other Ingredients}
+
+\begin{itemize}
+\tightlist
+\item
+  olive oil / cooking oil
+\end{itemize}
+
+Alternatively use a seasoning blend like poultry seasoning or Creole/Cajun seasoning.
+
+\section{Prep}\label{prep-6}
+
+A few hours before cooking the chicken, get a sturdy pair of scissors and cut along either side of the spine of the chicken, cutting through the back part of the ribs so that you can completely remove the spine. With the breast side up, push down so that the chicken is flattened out - the trick to cooking the chicken through evenly while keeping the breast juicy. If you have trouble, it can help to slice straight up and down through the back of the central part of the breastbone. Not too much, just a small cut, which will help you break the bone much more easily.
+
+Salt the chicken very generously all over, then place it on a wire rack on top of a baking sheet so it can dry brine in the fridge. This will help draw moisture ouf of the skin and get a crispier skin. Against, never underestimate the impact of the \hyperref[dry-brining]{dry brine}!
+
+\emph{Some recipes will have you get under the skin of the chicken and put butter and other herbs and spices to further increase the flavor. It's a little extra work, but if you have the time it's a great way to make an even juicier, more flavorful bird!}
+
+\section{Recipe}\label{recipe-7}
+
+Shortly before you plan to roast the chicken, remove the chicken from the fridge. Set the oven to 450 degrees, then dice the vegetables as it preheats. Toss lightly with salt and olive oil, and place on the baking sheet \emph{under} the wire rack holding the chicken. Shortly before placing in the oven, drizzle/rub olive oil onto the top of the chicken, then place in the oven and roast for approximately 60 to 75 minutes, checking with a thermometer to ensure the breast is cooked to 165 degrees (much higher than this for too long and it'll start to dry out).\footnote{If using a 3 lb fryer chicken, you can reduce the cooking time appropriately, but you might need to leave the vegetables in longer to ensure they finish cooking.} By this time the vegetables should be thoroughly cooked (and naturally basted in the juices dripping from the chicken).
+
+Let the chicken rest for 5-10 minutes before carving and serving, and if there's a lot of juice in the pan feel free to some of it out and drizzle over the sliced chicken and vegetables.
+
+\section{Online recipes to check}\label{online-recipes-to-check-6}
+
+allrecipes has a version that doesn't include roasting the vegetables at the same time, but is a \href{https://www.allrecipes.com/recipe/246274/spatchcock-chicken/}{good reference} for how to spatchcock a chicken.
+
+The Pioneer Woman has a \href{https://www.thepioneerwoman.com/food-cooking/recipes/a46353961/spatchcock-chicken-recipe/}{spatchcock chicken recipe} that combines both the roasted chicken and the roasted vegetables into one step. Her recipe is a good example of how you can pack additional seasonings and flavorings (or almost an entire stick of butter in her case) under the breast skin to dial up the flavor.
+
+\part*{Apppendix}\label{part-apppendix}
+\addcontentsline{toc}{part}{Apppendix}
+
+\chapter*{Common Shortcuts \& Techniques}\label{common-shortcuts-techniques}
+\addcontentsline{toc}{chapter}{Common Shortcuts \& Techniques}
+
+A few quick tricks and shortcuts that appear in a few different recipes, collected for reference here.
+
+\section*{Shortcut chicken stock}\label{shortcut-chicken-stock}
+\addcontentsline{toc}{section}{Shortcut chicken stock}
+
+Lots of recipes tell you to have warm stock ready on the side. This is most relevant when you need to have a hot liquid ready to whisk into a mix, \emph{especially} when a roux is involved and you risk getting lumpy gravy / broth. This isn't really a concern for most of the recipes here, so you can just microwave water so it's hot and add the hot water to the pot or pan. There's no difference between adding stock and adding water and stirring in somme Better than Boullion, so this is another pot you don't have to worry about.
+
+\section*{Dry Brining}\label{dry-brining}
+\addcontentsline{toc}{section}{Dry Brining}
+
+Dry brining is a simple step that adds a lot of flavor to the final dish. This works well for these recipes for a few reasons.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Dry brining lets the salt penetrate the entire cut of meat evenly, meaning that the meal is seasoned more evenly. It might seem like you're using a lot of salt, but this will save you time and prevent you from overseasoning at the end - you might have to add a lot of salt on the surface if the vast majority of the cut of meat is unseasoned and bland.
+\item
+  Dry brining helps you achieve a much better sear. When you dry brine a cut of meat in the fridge, the cold, dry fridge air helps pull moisture out of the surface of the meat. This helps you build up a much more reliable crust on the meat, adding \emph{a lot} more flavor to the end product.
+\item
+  Dry brining also prevents muscle fibers from contracting while you cook the meat. This is really obvious when you cook shrimp. You start with plump, juicy shrimp , but soon after being exposed to heat they rapidly shrivel in the pan and curl up.
+\end{enumerate}
+
+For more info on the science behind this check out this Serious Eats \href{https://www.seriouseats.com/how-to-dry-brine}{article on dry brining}, as well as Southern Living's \href{https://www.southernliving.com/wet-brine-vs-dry-brine-12240169}{comparison of wet brines and dry brines}. Admittedly you don't need to know the science behind it, but it helps drive home the point of why it adds so much flavor to the meal.
+
+Doing a dry brine is also easy because it doesn't involve creating a salt bath like a wet brine involves. It doesn't involve much time at all actually, just a few minutes to pull the cut of meat out of the fridge, season it generously with kosher salt, and leaving it (uncovered) in the fridge for a few hours for chicken thighs and steaks, or close to 24 hours for large roasts.
+
+\chapter*{Sharing this cookbook}\label{sharing-this-cookbook}
+\addcontentsline{toc}{chapter}{Sharing this cookbook}
+
+Use the link \url{https://plorner.github.io/saturdaycookbook/index.html} or the below QR code to access the online (most up-to-date) version of the cookbook:
+
+\begin{center}\includegraphics[width=0.4\linewidth]{images/isc_qrcode} \end{center}
+
+\bibliography{book.bib,packages.bib}
+
+\end{document}

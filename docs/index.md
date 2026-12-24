@@ -31,12 +31,8 @@ This is a small way of paying back a loving wife and mother who worked for years
 
 And to my loving wife: I'm sorry again about that time crab ended up on the ceiling. It won't happen again. Probably...
 
-With love,\n
+With love,
 Hurricane Paul
-
-# Dedication  {-}
-
-For an amazing Mom who always put dinner on the table
 
 # Intro to Low-Kitchen-Impact Cooking {-}
 
@@ -44,7 +40,7 @@ So what does "low impact" mean when it comes to the kitchen? Basically, it means
 
 1. *Time spent prepping is kept to a minimum*
 
-Low impact cooking doesn't involve extensive prep time. Is strew meat on sale at the grocery store? And it's already cubed and ready for the pot? Grab it. Baby gold potatoes don't require dicing or peeling - let's get them involved as well.
+Low-kitchen-impact cooking doesn't involve extensive prep time. Is strew meat on sale at the grocery store? And it's already cubed and ready for the pot? Grab it. Baby gold potatoes don't require dicing or peeling - let's get them involved as well.
 
 2. *Cooking implements are few and far between*
 
@@ -57,7 +53,7 @@ That's it. Occasionally I'll ask you to grab the pasta strainer or a masher for 
 
 3. *All the cooking happens in either one pot or one pan*
 
-Low impact cooking means that you're never getting extra pots and pans dirty. Only one pot or pan that's actively being used. At most, there's a second pot being used to heat up pasta. That's it. 
+Low-kitchen-impact cooking means that you're never getting extra pots and pans dirty. Only one pot or pan that's actively being used. At most, there's a second pot being used to heat up pasta. That's it. 
 
 4. *Limited ingredients that are accessible and don't spoil*
 
@@ -65,7 +61,7 @@ I'll be honest, the ingredients here are going to involve a few usual suspects. 
 
 5. *No need to scale up, these recipes WILL give you a few meals*
 
-One of the keys of low impact cooking is getting the most out of every time you fire up the oven. For most of these recipes, you'll naturally have enough for a few servings' worth of leftovers. That means you get delicious, homecooked meals two or three more times, and all it takes is a few minutes in the microwave.
+One of the keys of Low-kitchen-impact cooking is getting the most out of every time you fire up the oven. For most of these recipes, you'll naturally have enough for a few servings' worth of leftovers. That means you get delicious, home-cooked meals two or three more times, and all it takes is a few minutes in the microwave.
 
 6. *Hands off cooking that doesn't chain you to the stove*
 

@@ -1,4 +1,4 @@
-guiness-beef-stew
+guinness-beef-stew
 ingredients
 prep
 recipe
@@ -12,7 +12,7 @@ classic-chicken-noodle-soup
 ingredients-2
 recipe-2
 online-recipes-to-check-2
-lohikeitto
+creamy-salmon-chowder
 ingredients-3
 prep-2
 recipe-3

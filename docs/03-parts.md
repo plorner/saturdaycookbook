@@ -1,14 +1,14 @@
 # (PART\*) Dutch Oven recipes for the oven {-}
 
-# Guiness Beef Stew
+# Guinness Beef Stew
 
-This is a classic, and no one who tastes it will ever believe how easy it is. Do you *need* to use Guiness (or another stout) for the broth? No, but it adds a whole bunch flavor that takes this beef stew above and beyond. One can or bottle is enough, and you can top up with a little bit of chicken stock if you think the liquid is a little short.
+This is a classic, and no one who tastes it will ever believe how easy it is. Do you *need* to use Guinness (or another stout) for the broth? No, but it adds a whole bunch flavor that takes this beef stew above and beyond. One can or bottle is enough, and you can top up with a little bit of chicken stock if you think the liquid is a little short.
 
 <img src="images/beefstew_wide.jpg" alt="" width="60%" style="display: block; margin: auto;" />
 
-## ingredients 
+## Ingredients 
 
-**Meat**
+**Protein**
 
 - 2.5 lbs chuck roast OR stew meat^[Tyler's dad works as a meat cutter and uses this for great beef stews. Online foodies will insist these off cuts are awful and you should ALWAYS buy chuck. I think this opinion was more popular before beef prices really took off!]
 
@@ -20,7 +20,7 @@ This is a classic, and no one who tastes it will ever believe how easy it is. Do
 - 1-2 lbs Baby Dutch gold potatoes^[These make life easier because 1) you don't need to peel these and 2) as a waxy potato you don't need to worry about them falling part if the stew takes longer than you expected.]
 - 3-4 cloves garlic
 
-**Spice rack**
+**Seasonings**
 
 - 1 bay leaf
 - 1 tbsp garlic powder
@@ -30,7 +30,7 @@ This is a classic, and no one who tastes it will ever believe how easy it is. Do
 - 2 tbsp tomato paste (extra)
 - 1/2 tbsp paprika / smoked paprika (extra)
 
-**Other ingredients**
+**Other Ingredients**
 
 - 1 can/bottle of Guinness stout
 - 2 cups chicken stock (to supplement beer for stewing liquid)^[Most recipes tell you to have the stock warmed in a pot so you can pour / whisk it into the vegetables and beef. Microwaving water and dropping some Better than Boullion in there works just as well. See [Shortcut Chicken Stock](#shortcut-chicken-stock).]
